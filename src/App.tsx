@@ -24,7 +24,7 @@ ChartJS.register(
 );
 
 function App() {
-  const [initialCapital, setInitialCapital] = useState('1000000');
+  const [initialCapital, setInitialCapital] = useState('');
   const [isStarted, setIsStarted] = useState(false);
 
   // --- Simulation State ---
@@ -110,12 +110,14 @@ function App() {
                 <div className="mb-3">
                   <label htmlFor="initialCapital" className="form-label">初期資産（円）</label>
                   <input
-                    type="number"
+                    type="text"
+                    inputMode="numeric"
+                    pattern="[0-9]*"
                     className="form-control"
                     id="initialCapital"
                     value={initialCapital}
                     onChange={(e) => setInitialCapital(e.target.value)}
-                    min="10000"
+                    placeholder='例: 1000000'
                   />
                 </div>
                 <button className="btn btn-primary w-100" onClick={handleStart}>
