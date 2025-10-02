@@ -11,7 +11,7 @@ import {
   Tooltip,
   Legend,
 } from 'chart.js';
-import rawData from './sp500_data.json';
+import rawData from './lehman_shock_data.json';
 
 ChartJS.register(
   CategoryScale,
@@ -97,7 +97,7 @@ function App() {
   return (
     <div className="container mt-4">
       <header className="text-center mb-4">
-        <h1>コロナショック株価暴落シミュレーター</h1>
+        <h1>リーマンショック株価暴落シミュレーター</h1>
       </header>
 
       {!isStarted ? (
